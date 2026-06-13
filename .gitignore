@@ -3,5 +3,5 @@
 .DS_STORE
 # Ignore Gradle build output directory
 build
-data
-index
+app/data/
+app/index/
